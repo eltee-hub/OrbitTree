@@ -1,0 +1,10 @@
+{
+  "description": "A responsive, five-page OrbitTree website that helps visitors explore the brand, navigate its services, and find relevant information across devices.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
